@@ -1,0 +1,7 @@
+{
+  "name": "AL QURAN MUSHAF",
+  "description": "A premium golden Mushaf-style Quran application with AI integration, featuring Uthmani script, Urdu translation, and multilingual AI support.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
